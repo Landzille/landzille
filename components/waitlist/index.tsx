@@ -77,7 +77,7 @@ const SummerWaitlistSection: React.FC = () => {
           </h2>
           <p className={styles.description}>
             If you&apos;re a student, parent, or educator and want to be
-            notified about Summer 2026, sign up here:
+            notified about Summer 2027, sign up here:
           </p>
 
           <form onSubmit={handleSubmit} className={styles.form}>

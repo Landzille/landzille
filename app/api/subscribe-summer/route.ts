@@ -77,7 +77,7 @@ export async function POST(request: NextRequest) {
             LNAME: lastName,
             PHONE: phone || "",
           },
-          tags: ["Summer 2026"],
+          tags: ["Summer 2027"],
         }),
       }),
       logToGoogleSheet({ firstName, lastName, email, phone }),
@@ -101,14 +101,14 @@ export async function POST(request: NextRequest) {
             )}`,
           },
           body: JSON.stringify({
-            tags: [{ name: "Summer 2026", status: "active" }],
+            tags: [{ name: "Summer 2027", status: "active" }],
           }),
         });
 
         return NextResponse.json(
           {
             message:
-              "You're already on our list! We'll notify you about Summer 2026.",
+              "You're already on our list! We'll notify you about Summer 2027.",
           },
           { status: 200 }
         );
@@ -139,7 +139,7 @@ export async function POST(request: NextRequest) {
     }
 
     return NextResponse.json(
-      { message: "Successfully joined! We'll notify you about Summer 2026." },
+      { message: "Successfully joined! We'll notify you about Summer 2027." },
       { status: 200 }
     );
   } catch (error) {

@@ -73,7 +73,7 @@ const SummerWaitlistSection: React.FC = () => {
 
         <div className={styles.formWrapper}>
           <h2 className={styles.title}>
-            Ready to Join This Year&apos;s Cohort?
+            Ready to Join the 2027 Cohort?
           </h2>
           <p className={styles.description}>
             If you&apos;re a student, parent, or educator and want to be
@@ -127,10 +127,10 @@ const SummerWaitlistSection: React.FC = () => {
 
             <button
               type="submit"
-              disabled={true}
+              disabled={status === "loading"}
               className={styles.submitButton}
             >
-              {status === "loading" ? "Joining..." : "Closed"}
+              {status === "loading" ? "Joining..." : "Join Now"}
             </button>
           </form>
 

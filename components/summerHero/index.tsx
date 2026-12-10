@@ -104,7 +104,7 @@ export const SummerHero: React.FC = () => {
           {/* Waitlist Form */}
           <div className={styles.formCard}>
             <h2 className={formStyles.title}>
-              Ready to Join This Year&apos;s Cohort?
+              Ready to Join the 2027 Cohort?
             </h2>
             <p className={formStyles.description}>
               If you&apos;re a student, parent, or educator and want to be
@@ -158,10 +158,10 @@ export const SummerHero: React.FC = () => {
 
               <button
                 type="submit"
-                disabled={true}
+                disabled={status === "loading"}
                 className={formStyles.submitButton}
               >
-                {status === "loading" ? "Joining..." : "Closed"}
+                {status === "loading" ? "Joining..." : "Join Now"}
               </button>
             </form>
 

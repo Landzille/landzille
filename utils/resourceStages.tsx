@@ -44,11 +44,11 @@ export const resourceStages: Stage[] = [
     title: "Spot the growth",
     description: "Learn where opportunity is forming.",
     resources: [
+      findResource("The Marina Effect"),
       findResource("DFW Growth Corridors"),
       findResource("Growth Intelligence Index"),
       findResource("North Texas Infrastructure & Economic Development Atlas"),
       findResource("The Chisholm Trail"),
-      findResource("The Marina Effect"),
     ],
   },
   {

@@ -25,6 +25,14 @@ export interface Resource {
 }
 
 export const allResources: Resource[] = [
+  {
+    id: "",
+    title: "The Marina Effect",
+    subtitle: "How Marinas Shape Land Values Around Texas Lakes",
+    image: "/assets/resources/The-Marina-Effect.jpeg",
+    downloadUrl: "/downloads/resources/The-Marina-Effect.pdf",
+    resourceType: "Report",
+  },
    {
     id: "",
     title: "Everybody Can Build Wealth. You Can Too.",

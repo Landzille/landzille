@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getServerSession } from "next-auth";
 import { authOptions } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
+import { revalidatePath } from "next/cache";
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
@@ -84,6 +85,9 @@ export async function PUT(
       },
     });
 
+    revalidatePath("/blog");
+    revalidatePath("/blog/[slug]", "page");
+
     return NextResponse.json(post);
   } catch (error) {
     console.error("Error updating post:", error);
@@ -110,6 +114,9 @@ export async function DELETE(
     await prisma.post.delete({
       where: { id },
     });
+
+    revalidatePath("/blog");
+    revalidatePath("/blog/[slug]", "page");
 
     return NextResponse.json({ message: "Post deleted successfully" });
   } catch (error) {

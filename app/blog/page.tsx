@@ -9,8 +9,9 @@ import OtherHeroSection from "@/components/otherHeros";
 import DownloadMagazine from "@/components/downloadMagazine";
 import Footer from "@/components/footer";
 
-export const dynamic = "force-dynamic";
-export const revalidate = 0;
+// Cache the rendered page for an hour; it is refreshed immediately when a post
+// is created, edited or deleted (see app/api/posts).
+export const revalidate = 3600;
 
 type Post = {
   id: string;
@@ -39,7 +40,6 @@ async function getPosts() {
     },
   });
 
-  console.log("📚 Fetched posts:", posts.length); // Debug log
   return posts;
 }
 

@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getServerSession } from "next-auth";
 import { authOptions } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
+import { revalidatePath } from "next/cache";
 
 export const dynamic = 'force-dynamic';
 export const runtime = 'nodejs';
@@ -77,6 +78,9 @@ export async function POST(request: NextRequest) {
         },
       },
     });
+
+    revalidatePath("/blog");
+    revalidatePath("/blog/[slug]", "page");
 
     return NextResponse.json(post, { status: 201 });
   } catch (error) {

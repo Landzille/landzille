@@ -9,6 +9,14 @@ import DownloadMagazine from "@/components/downloadMagazine";
 import Footer from "@/components/footer";
 import HeaderNew from "@/components/headerNew";
 
+export const revalidate = 3600;
+
+// No pages are built ahead of time; each post is rendered on first visit,
+// then served from cache until revalidated.
+export function generateStaticParams() {
+  return [];
+}
+
 async function getPost(slug: string) {
   const post = await prisma.post.findFirst({
     where: {

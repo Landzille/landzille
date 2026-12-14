@@ -48,6 +48,7 @@ export const resourceStages: Stage[] = [
       findResource("Growth Intelligence Index"),
       findResource("North Texas Infrastructure & Economic Development Atlas"),
       findResource("The Chisholm Trail"),
+      findResource("The Marina Effect"),
     ],
   },
   {

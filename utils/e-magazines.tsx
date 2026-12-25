@@ -8,6 +8,13 @@ interface Magazines {
 
 export const allMagazines: Magazines[] = [
   {
+    id: "21",
+    title: "I am Land - Vol 21",
+    subtitle: "All I Want is Land",
+    image: "/assets/magazines/I-am-land-21.jpeg",
+    downloadUrl: "/downloads/magazines/LANDZILLE_E-Magazine_21.pdf",
+  },
+  {
     id: "20",
     title: "I am Land - Vol 20",
     subtitle: "Why Dodd City",
